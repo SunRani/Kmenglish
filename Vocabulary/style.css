@@ -12,8 +12,10 @@ body {
     background-color: azure;
 }
 
-.A1 p{
-
+.content a {
+    color: black;
+    font-weight: bold;
+    font-size: xx-large;
 }
 
 .footer {
