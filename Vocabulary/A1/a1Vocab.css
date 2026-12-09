@@ -1,8 +1,48 @@
+a {
+    text-decoration: none;
+    color: white;
+}
+
 body {
     height: 100vh;
     margin: 0;
     font-family: fantasy;
     display: flex;
     flex-direction: column;
-    background-color:blueviolet;
+    background-color: azure;
 }
+
+.content a {
+    color: black;
+    font-weight: bold;
+    font-size: xx-large;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f2937;
+    color: #eee;
+}
+
+.header,
+.top-content {
+    display: flex;
+    justify-content: space-around;
+    background-color: #1f2937;
+    color: white;
+}
+
+
+
+.right-links {
+    display: flex;
+    gap: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.top-title {
+    font-weight: 1000;
+    font-size: 30px;
+}
+
