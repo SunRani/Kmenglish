@@ -1,22 +1,248 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="a1Vocab.css" /> 
-    <title>A1 Vocabulary</title>
-</head>
-<body>
-    <div class="top">
-        <div class="header">
-            <p class="logo">Kmenglish</p>
-            <ul class="right-links">
-                <a href="../../index.html">Home</a>
-                <a href="Grammar/grammerHome.html">Grammar</a>
-                <a href="Vocabulary/index.html">Vocabulary</a>
-                <a href="Exam/examHome.html">Exam</a>
-            </ul>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>A1 Vocabulary | KmEnglish</title>
+
+    <link rel="stylesheet" href="a1Vocab.css" />
+
+    <!-- Khmer font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a href="../../index.html" class="logo">KmEnglish</a>
+
+      <nav>
+        <ul>
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../../Grammar/grammerHome.html">Grammar</a></li>
+          <li><a href="../index.html" class="active">Vocabulary</a></li>
+          <li><a href="#">Exams</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div class="breadcrumb">
+        <a href="../index.html">Vocabulary</a>
+        <span>/</span>
+        <span>A1 Beginner</span>
+      </div>
+
+      <section class="intro">
+        <span class="level-label">BEGINNER LEVEL</span>
+
+        <h1>A1 Vocabulary</h1>
+
+        <p>
+          Welcome to A1! Start building your English vocabulary with everyday
+          words and phrases. Choose a topic below and learn at your own pace.
+        </p>
+      </section>
+
+      <!-- Learning progress -->
+      <section class="progress-section">
+        <div class="progress-heading">
+          <h2>Your Learning Journey</h2>
+          <span id="progress-text">0 / 12 topics completed</span>
         </div>
-    <h1>HELLO</h1>
-</body>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <p>Complete topics and quizzes to track your progress.</p>
+      </section>
+
+      <!-- Topic cards -->
+      <section class="topics-section">
+        <div class="section-heading">
+          <div>
+            <h2>Choose a Topic</h2>
+            <p>Learn vocabulary through everyday situations.</p>
+          </div>
+        </div>
+
+        <div class="topic-grid">
+          <a href="greetings.html" class="topic-card">
+            <div class="topic-icon">👋</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 01</span>
+              <h3>Greetings</h3>
+              <p>
+                Learn how to say hello, introduce yourself, and use polite
+                expressions.
+              </p>
+            </div>
+            <div class="topic-footer">
+              <span>12 words and phrases</span>
+              <span class="start-link">Start Learning →</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">👨‍👩‍👧</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 02</span>
+              <h3>Family</h3>
+              <p>
+                Learn words for parents, siblings, and other family members.
+              </p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🔢</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 03</span>
+              <h3>Numbers</h3>
+              <p>Practice counting, ages, and basic numbers.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🍎</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 04</span>
+              <h3>Food and Drinks</h3>
+              <p>Learn the names of common foods, drinks, and meals.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🏫</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 05</span>
+              <h3>School</h3>
+              <p>Learn classroom objects, subjects, and school vocabulary.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🏠</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 06</span>
+              <h3>Home</h3>
+              <p>Explore rooms, furniture, and everyday household objects.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🎨</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 07</span>
+              <h3>Colors</h3>
+              <p>Learn basic colors and how to describe objects.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">📅</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 08</span>
+              <h3>Days and Months</h3>
+              <p>Practice days of the week, months, and dates.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🐘</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 09</span>
+              <h3>Animals</h3>
+              <p>Learn the names of familiar animals.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🖐️</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 10</span>
+              <h3>Body Parts</h3>
+              <p>Learn basic vocabulary for the human body.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">🚶</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 11</span>
+              <h3>Daily Activities</h3>
+              <p>Learn common actions and everyday routines.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+
+          <a href="#" class="topic-card coming-soon">
+            <div class="topic-icon">📍</div>
+            <div class="topic-info">
+              <span class="topic-number">TOPIC 12</span>
+              <h3>Places</h3>
+              <p>Learn the names of common places and locations.</p>
+            </div>
+            <div class="topic-footer">
+              <span>Coming soon</span>
+              <span>Not started</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <div class="back-link">
+        <a href="../index.html">← Back to Vocabulary Levels</a>
+      </div>
+    </main>
+
+    <footer>
+      <p>KmEnglish | Learn English step by step.</p>
+    </footer>
+  </body>
 </html>

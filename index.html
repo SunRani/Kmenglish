@@ -1,241 +1,179 @@
-
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css">
-    <title>KmEnglish - Learn English</title>
-</head>
+    <link rel="stylesheet" href="style.css" />
+    <title>Kmenglish - Learn English</title>
+  </head>
 
-<body>
-
+  <body>
     <!-- Navigation -->
     <div class="top">
+      <div class="header">
+        <a class="logo" href="index.html">Kmenglish</a>
 
-        <div class="header">
-            <a class="logo" href="index.html">KmEnglish</a>
+        <nav>
+          <ul class="right-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#learning">Learn</a></li>
+            <li><a href="Grammar/grammerHome.html">Grammar</a></li>
+            <li><a href="Vocabulary/index.html">Vocabulary</a></li>
+            <li><a href="Exam/examHome.html">Exams</a></li>
+          </ul>
+        </nav>
+      </div>
 
-            <nav>
-                <ul class="right-links">
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="#learning">Learn</a></li>
-                    <li><a href="Grammar/grammerHome.html">Grammar</a></li>
-                    <li><a href="Vocabulary/index.html">Vocabulary</a></li>
-                    <li><a href="Exam/examHome.html">Exams</a></li>
-                </ul>
-            </nav>
+      <!-- Welcome Section -->
+      <div class="top-content">
+        <div class="top-left">
+          <p class="top-title">សួស្តី!</p>
+
+          <h1>Let's learn English together.</h1>
+
+          <p>
+            Improve your English one lesson at a time. Learn new vocabulary,
+            understand grammar, and practice your skills.
+          </p>
+
+          <a class="top-button" href="#learning"> Start Learning </a>
         </div>
 
-        <!-- Welcome Section -->
-        <div class="top-content">
-
-            <div class="top-left">
-                <p class="top-title">សួស្តី!</p>
-
-                <h1>Let's learn English together.</h1>
-
-                <p>
-                    Improve your English one lesson at a time.
-                    Learn new vocabulary, understand grammar,
-                    and practice your skills.
-                </p>
-
-                <a class="top-button" href="#learning">
-                    Start Learning
-                </a>
-            </div>
-
-            <div class="top-right">
-                <img
-                    class="image"
-                    alt="Books and educational materials"
-                    src="https://images.openai.com/static-rsc-4/-yle2A4AQnP8EBNI5z8ecxQQqVx2WHls9bfKdyNym4fgU48d5Zzf10bNlNm3lRskaXBx3HVCYbu7VHWG3rqKSYO-0l74o6bXVhqUmGmECtlqbuywYSgcoR7Fq7tW9V8k5vqdJeKmJEPnLe5ndL-YwsbfjdcJUiZiZBjBi8EQfYVZFI3U1H42aPdhX9KY67PP?purpose=fullsize"
-                >
-            </div>
-
+        <div class="top-right">
+          <img
+            class="image"
+            alt="Books and educational materials"
+            src="https://images.openai.com/static-rsc-4/-yle2A4AQnP8EBNI5z8ecxQQqVx2WHls9bfKdyNym4fgU48d5Zzf10bNlNm3lRskaXBx3HVCYbu7VHWG3rqKSYO-0l74o6bXVhqUmGmECtlqbuywYSgcoR7Fq7tW9V8k5vqdJeKmJEPnLe5ndL-YwsbfjdcJUiZiZBjBi8EQfYVZFI3U1H42aPdhX9KY67PP?purpose=fullsize"
+          />
         </div>
+      </div>
     </div>
-
 
     <!-- Interactive Learning Section -->
     <main>
+      <section class="learning-section" id="learning">
+        <div class="section-heading">
+          <h2>Start Learning</h2>
+          <p>Choose a subject and start improving your English!</p>
+        </div>
 
-        <section class="learning-section" id="learning">
+        <div class="cards">
+          <!-- Vocabulary Card -->
+          <a class="card vocabulary-card" href="Vocabulary/index.html">
+            <div class="card-icon">Aa</div>
 
-            <div class="section-heading">
-                <h2>Start Learning</h2>
-                <p>Choose a subject and start improving your English!</p>
-            </div>
-
-            <div class="cards">
-
-                <!-- Vocabulary Card -->
-                <a class="card vocabulary-card"
-                   href="Vocabulary/index.html">
-
-                    <div class="card-icon">Aa</div>
-
-                    <h3>វាក្យសព្ទ</h3>
-                    <h4>Vocabulary</h4>
-
-                    <p>
-                        Learn new English words, their meanings,
-                        and how to pronounce them.
-                    </p>
-
-                    <span class="card-link">Start Learning →</span>
-
-                </a>
-
-
-                <!-- Grammar Card -->
-                <a class="card grammar-card"
-                   href="Grammar/grammerHome.html">
-
-                    <div class="card-icon">文</div>
-
-                    <h3>វេយ្យាករណ៍</h3>
-                    <h4>Grammar</h4>
-
-                    <p>
-                        Understand English grammar through
-                        lessons and examples.
-                    </p>
-
-                    <span class="card-link">Start Learning →</span>
-
-                </a>
-
-
-                <!-- Practice Card -->
-                <a class="card practice-card"
-                   href="Exam/examHome.html">
-
-                    <div class="card-icon">✓</div>
-
-                    <h3>ការអនុវត្ត</h3>
-                    <h4>Practice</h4>
-
-                    <p>
-                        Test your knowledge with exercises
-                        and practice questions.
-                    </p>
-
-                    <span class="card-link">Practice Now →</span>
-
-                </a>
-
-
-                <!-- Progress Card -->
-                <a class="card progress-card"
-                   href="#coming-soon">
-
-                    <div class="card-icon">★</div>
-
-                    <h3>ការរីកចម្រើន</h3>
-                    <h4>My Progress</h4>
-
-                    <p>
-                        Keep track of your lessons,
-                        vocabulary, and learning progress.
-                    </p>
-
-                    <span class="card-link">Coming Soon</span>
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- Learning Resources Section -->
-        <section class="resources-section">
-
-            <div class="section-heading">
-                <h2>Learning Resources</h2>
-                <p>
-                    Looking for something specific?
-                    Browse our English learning materials.
-                </p>
-            </div>
-
-            <div class="resources">
-
-                <a class="resource-card"
-                   href="Grammar/grammerHome.html">
-
-                    <div>
-                        <h3>Grammar Reference</h3>
-                        <p>
-                            Explore grammar rules, sentence structures,
-                            tenses, and examples.
-                        </p>
-                    </div>
-
-                    <span>Explore Grammar →</span>
-
-                </a>
-
-
-                <a class="resource-card"
-                   href="Vocabulary/index.html">
-
-                    <div>
-                        <h3>Vocabulary Reference</h3>
-                        <p>
-                            Browse English words, definitions,
-                            pronunciations, and translations.
-                        </p>
-                    </div>
-
-                    <span>Explore Vocabulary →</span>
-
-                </a>
-
-
-                <a class="resource-card"
-                   href="Exam/examHome.html">
-
-                    <div>
-                        <h3>Exam Preparation</h3>
-                        <p>
-                            Find practice questions and
-                            prepare for English exams.
-                        </p>
-                    </div>
-
-                    <span>Explore Exams →</span>
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- Future Progress Section -->
-        <section class="coming-soon" id="coming-soon">
-
-            <h2>Your English Learning Journey</h2>
+            <h3>វាក្យសព្ទ</h3>
+            <h4>Vocabulary</h4>
 
             <p>
-                Keep practicing, learn something new every day,
-                and watch your English improve!
+              Learn new English words, their meanings, and how to pronounce
+              them.
             </p>
 
-        </section>
+            <span class="card-link">Start Learning →</span>
+          </a>
 
+          <!-- Grammar Card -->
+          <a class="card grammar-card" href="Grammar/grammerHome.html">
+            <div class="card-icon">文</div>
+
+            <h3>វេយ្យាករណ៍</h3>
+            <h4>Grammar</h4>
+
+            <p>Understand English grammar through lessons and examples.</p>
+
+            <span class="card-link">Start Learning →</span>
+          </a>
+
+          <!-- Practice Card -->
+          <a class="card practice-card" href="Exam/examHome.html">
+            <div class="card-icon">✓</div>
+
+            <h3>ការអនុវត្ត</h3>
+            <h4>Practice</h4>
+
+            <p>Test your knowledge with exercises and practice questions.</p>
+
+            <span class="card-link">Practice Now →</span>
+          </a>
+
+          <!-- Progress Card -->
+          <a class="card progress-card" href="#coming-soon">
+            <div class="card-icon">★</div>
+
+            <h3>ការរីកចម្រើន</h3>
+            <h4>My Progress</h4>
+
+            <p>
+              Keep track of your lessons, vocabulary, and learning progress.
+            </p>
+
+            <span class="card-link">Coming Soon</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Learning Resources Section -->
+      <section class="resources-section">
+        <div class="section-heading">
+          <h2>Learning Resources</h2>
+          <p>
+            Looking for something specific? Browse our English learning
+            materials.
+          </p>
+        </div>
+
+        <div class="resources">
+          <a class="resource-card" href="Grammar/grammerHome.html">
+            <div>
+              <h3>Grammar Reference</h3>
+              <p>
+                Explore grammar rules, sentence structures, tenses, and
+                examples.
+              </p>
+            </div>
+
+            <span>Explore Grammar →</span>
+          </a>
+
+          <a class="resource-card" href="Vocabulary/index.html">
+            <div>
+              <h3>Vocabulary Reference</h3>
+              <p>
+                Browse English words, definitions, pronunciations, and
+                translations.
+              </p>
+            </div>
+
+            <span>Explore Vocabulary →</span>
+          </a>
+
+          <a class="resource-card" href="Exam/examHome.html">
+            <div>
+              <h3>Exam Preparation</h3>
+              <p>Find practice questions and prepare for English exams.</p>
+            </div>
+
+            <span>Explore Exams →</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Future Progress Section -->
+      <section class="coming-soon" id="coming-soon">
+        <h2>Your English Learning Journey</h2>
+
+        <p>
+          Keep practicing, learn something new every day, and watch your English
+          improve!
+        </p>
+      </section>
     </main>
-
 
     <!-- Footer -->
     <footer class="footer">
-        <p>KmEnglish © 2026</p>
-        <p>Helping Cambodian students learn English.</p>
+      <p>KmEnglish © 2026</p>
+      <p>Helping Cambodian students learn English.</p>
     </footer>
-
-</body>
+  </body>
 </html>
