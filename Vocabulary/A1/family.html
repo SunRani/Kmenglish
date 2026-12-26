@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="family.css" />
+
+    <title>KmEnglish - Family</title>
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <a href="../../index.html" class="logo">KmEnglish</a>
+
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../../index.html">Home</a></li>
+          <li><a href="../index.html">Vocabulary</a></li>
+          <li><a href="../../Grammar/grammerHome.html">Grammar</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="lesson-container">
+      <!-- Breadcrumb -->
+      <div class="breadcrumb">
+        <a href="../index.html">Vocabulary</a>
+        <span> / </span>
+        <a href="a1Vocab.html">A1</a>
+        <span> / Family</span>
+      </div>
+
+      <!-- Lesson Heading -->
+      <section class="lesson-heading">
+        <span class="level-label">A1 BEGINNER</span>
+
+        <h1>Family Members</h1>
+
+        <p class="khmer-title">សមាជិកគ្រួសារ</p>
+
+        <p>
+          Learn how to talk about your family and describe your family members
+          in English.
+        </p>
+      </section>
+
+      <!-- Lesson Progress -->
+      <section class="progress-section">
+        <div class="progress-info">
+          <span>Lesson Progress</span>
+          <span id="lesson-progress-text">1 / 12</span>
+          <div class="progress-fill" id="lesson-progress-fill"></div>
+        </div>
+
+        <div class="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </section>
+
+      <!-- Learning Section -->
+      <section class="learning-section">
+        <div class="section-heading">
+          <h2>Learn the Words</h2>
+          <p>Study each family word and its Khmer translation.</p>
+        </div>
+
+        <!-- Flashcard -->
+        <div class="flashcard" id="flashcard">
+          <div class="card-category" id="card-category">Family</div>
+
+          <div class="card-content">
+            <h2 id="english-word">Mother</h2>
+
+            <p class="pronunciation" id="pronunciation">/ˈmʌðər/</p>
+
+            <div class="translation" id="translation">ម្តាយ</div>
+
+            <p class="card-hint" id="card-hint">
+              Click the button to reveal the translation.
+            </p>
+          </div>
+
+          <div class="card-actions">
+            <button id="audio-button" class="secondary-button">
+              🔊 Listen
+            </button>
+
+            <button id="flip-button" class="primary-button">
+              Show Translation
+            </button>
+          </div>
+        </div>
+
+        <!-- Flashcard Navigation -->
+        <div class="card-navigation">
+          <button id="previous-button" class="secondary-button">
+            ← Previous
+          </button>
+
+          <button id="next-button" class="primary-button">Next →</button>
+        </div>
+      </section>
+
+      <!-- Quiz Section -->
+      <section class="quiz-section" id="quiz">
+        <div class="section-heading">
+          <span class="level-label">TEST YOURSELF</span>
+          <h2>Quick Practice</h2>
+          <p>Choose the correct Khmer translation.</p>
+        </div>
+
+        <div class="quiz-card">
+          <p class="question-number" id="question-number">Question 1</p>
+
+          <h2 id="quiz-question">What does "Mother" mean?</h2>
+
+          <div class="quiz-options" id="quiz-options">
+            <!-- JavaScript creates the answers here -->
+          </div>
+
+          <p id="quiz-feedback" class="quiz-feedback" aria-live="polite"></p>
+
+          <button id="quiz-next" class="primary-button" disabled>
+            Next Question →
+          </button>
+        </div>
+      </section>
+
+      <!-- Completion -->
+      <section class="completion-section">
+        <h2>Keep Learning!</h2>
+
+        <p>
+          Practice these family words and try using them to describe your own
+          family in English.
+        </p>
+
+        <a href="a1Vocab.html" class="back-button"> ← Back to A1 Vocabulary </a>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>KmEnglish © 2026</p>
+      <p>Helping Cambodian students learn English.</p>
+    </footer>
+
+    <!-- Load progress.js before family.js -->
+    <script src="../../js/progress.js"></script>
+    <script src="family.js"></script>
+    <script src="../../js/review.js"></script>
+    <script src="../../js/lesson.js"></script>
+  </body>
+</html>

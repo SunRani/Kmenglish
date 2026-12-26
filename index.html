@@ -98,7 +98,7 @@
           </a>
 
           <!-- Progress Card -->
-          <a class="card progress-card" href="#coming-soon">
+          <a class="card progress-card" href="#learning-progress">
             <div class="card-icon">★</div>
 
             <h3>ការរីកចម្រើន</h3>
@@ -159,14 +159,27 @@
         </div>
       </section>
 
-      <!-- Future Progress Section -->
-      <section class="coming-soon" id="coming-soon">
-        <h2>Your English Learning Journey</h2>
+      <!-- LEARNING PROGRESS -->
 
-        <p>
-          Keep practicing, learn something new every day, and watch your English
-          improve!
-        </p>
+      <section class="progress-section" id="learning-progress">
+        <div class="section-heading">
+          <h2>My Learning Progress</h2>
+          <p>Keep track of how far you've come!</p>
+        </div>
+
+        <div class="progress-overview">
+          <p id="progress-text">0 out of 5 A1 lessons completed</p>
+
+          <div class="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NEXT LESSON -->
+
+      <section class="next-lesson-section">
+        <div id="next-lesson"></div>
       </section>
     </main>
 
@@ -175,5 +188,7 @@
       <p>KmEnglish © 2026</p>
       <p>Helping Cambodian students learn English.</p>
     </footer>
+
+    <script src="js/progress.js"></script>
   </body>
 </html>

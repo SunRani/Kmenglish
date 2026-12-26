@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>KmEnglish - Vocabulary Review</title>
+
+    <link rel="stylesheet" href="review.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="../index.html" class="logo">KmEnglish</a>
+
+      <nav>
+        <a href="../index.html">Home</a>
+        <a href="index.html">Vocabulary</a>
+        <a href="review.html">Review</a>
+      </nav>
+    </header>
+
+    <main class="review-container">
+      <section class="review-heading">
+        <p class="review-label">VOCABULARY PRACTICE</p>
+        <h1>Daily Review</h1>
+        <p>
+          Practice the words you've learned and keep building your English
+          vocabulary.
+        </p>
+      </section>
+
+      <section class="review-stats">
+        <p>
+          Words remaining:
+          <strong id="remaining-count">0</strong>
+        </p>
+      </section>
+
+      <!-- MODE SELECTION -->
+      <section id="mode-selection">
+        <h2>Choose Your Practice Mode</h2>
+        <p>How would you like to practice today?</p>
+
+        <div class="mode-options">
+          <button id="typing-mode">
+            <h3>Type the Translation</h3>
+            <p>Recall the answer and type it yourself.</p>
+          </button>
+
+          <button id="multiple-choice-mode">
+            <h3>Multiple Choice</h3>
+            <p>Choose the correct translation from four options.</p>
+          </button>
+        </div>
+      </section>
+
+      <!-- REVIEW ACTIVITY -->
+      <section id="review-area" hidden>
+        <div class="review-card">
+          <p id="review-category"></p>
+
+          <p id="review-direction"></p>
+
+          <h2 id="review-word"></h2>
+
+          <p id="review-pronunciation"></p>
+
+          <!-- TYPING INTERFACE -->
+          <div id="typing-area" hidden>
+            <form id="answer-form">
+              <input
+                type="text"
+                id="answer-input"
+                placeholder="Type your translation..."
+                autocomplete="off"
+                required
+              />
+
+              <button type="submit">Check Answer</button>
+            </form>
+          </div>
+
+          <!-- MULTIPLE CHOICE INTERFACE -->
+          <div id="multiple-choice-area" hidden>
+            <div id="choice-options"></div>
+          </div>
+
+          <!-- FEEDBACK -->
+          <p id="review-feedback" aria-live="polite"></p>
+
+          <!-- REVEAL ANSWER AFTER FOUR ATTEMPTS -->
+          <div id="review-answer" hidden>
+            <p>Correct answer:</p>
+            <h3 id="review-translation"></h3>
+            <button id="continue-button">Continue</button>
+          </div>
+        </div>
+
+        <button id="back-to-modes">Change Practice Mode</button>
+      </section>
+
+      <!-- COMPLETION -->
+
+      <section id="review-complete" hidden>
+        <div class="session-summary">
+          <p class="review-label">SESSION COMPLETE</p>
+
+          <h2>Great Work!</h2>
+
+          <p>Here's how you did in today's review.</p>
+
+          <div class="summary-total">
+            <h3 id="summary-total">0</h3>
+            <p>Words reviewed</p>
+          </div>
+
+          <div class="summary-results">
+            <div class="summary-item">
+              <h3 id="first-try-count">0</h3>
+              <p>Correct on first try</p>
+            </div>
+
+            <div class="summary-item">
+              <h3 id="second-try-count">0</h3>
+              <p>Correct on second try</p>
+            </div>
+
+            <div class="summary-item">
+              <h3 id="third-try-count">0</h3>
+              <p>Correct on third try</p>
+            </div>
+
+            <div class="summary-item">
+              <h3 id="revealed-count">0</h3>
+              <p>Answer revealed</p>
+            </div>
+          </div>
+
+          <a href="index.html">Back to Vocabulary</a>
+        </div>
+      </section>
+
+      <!-- NOTHING TO REVIEW -->
+      <section id="no-reviews" hidden>
+        <h2>You're all caught up!</h2>
+        <p>There are no words due for review right now.</p>
+        <a href="index.html">Back to Vocabulary</a>
+      </section>
+    </main>
+
+    <script src="../js/progress.js"></script>
+    <script src="../js/review.js"></script>
+
+    <!-- Vocabulary data -->
+    <script src="A1/greetings.js"></script>
+    <script src="A1/family.js"></script>
+
+    <!-- Review activities -->
+    <script src="review-modes/typing.js"></script>
+    <script src="review-modes/multiple-choice.js"></script>
+
+    <!-- Main review controller -->
+    <script src="review-page.js"></script>
+  </body>
+</html>
