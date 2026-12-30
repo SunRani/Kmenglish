@@ -1,3 +1,5 @@
+window.KmLessons = window.KmLessons || {};
+
 window.KmLessonData = {
     id: "numbers",
 
@@ -9,9 +11,27 @@ window.KmLessonData = {
             {
                 type: "multiple-choice",
                 weight: 1,
-
                 settings: {
                     direction: "english-to-khmer"
+                }
+            },
+            {
+                type: "typing",
+                weight: 1,
+                settings: {
+                    direction: "random"
+                }
+            },
+            {
+                type: "number-image-matching",
+                weight: 2,
+                settings: {}
+            },
+            {
+                type: "number-typing",
+                weight: 2,
+                settings: {
+                    direction: "random"
                 }
             }
         ]
@@ -19,86 +39,86 @@ window.KmLessonData = {
 
     vocabulary: [
         {
-            id: "numbers-one",
-            numeral: "1",
+            id: "number-one",
             english: "One",
             khmer: "មួយ",
-            pronunciation: "/wʌn/",
-            category: "Numbers"
+            number: 1,
+            image: "../../images/numbers/1-apple.png"
         },
         {
-            id: "numbers-two",
-            numeral: "2",
+            id: "number-two",
             english: "Two",
             khmer: "ពីរ",
-            pronunciation: "/tuː/",
-            category: "Numbers"
+            number: 2,
+            image: "../../images/numbers/2-oranges.png"
         },
         {
-            id: "numbers-three",
-            numeral: "3",
+            id: "number-three",
             english: "Three",
             khmer: "បី",
-            pronunciation: "/θriː/",
-            category: "Numbers"
+            number: 3,
+            image: "../../images/numbers/3-pencils.png"
         },
         {
-            id: "numbers-four",
-            numeral: "4",
+            id: "number-four",
             english: "Four",
             khmer: "បួន",
-            pronunciation: "/fɔːr/",
-            category: "Numbers"
+            number: 4,
+            image: "../../images/numbers/4-bananas.png"
         },
         {
-            id: "numbers-five",
-            numeral: "5",
+            id: "number-five",
             english: "Five",
             khmer: "ប្រាំ",
-            pronunciation: "/faɪv/",
-            category: "Numbers"
+            number: 5,
+            image: "../../images/numbers/5-cows.png"
         },
         {
             id: "numbers-six",
-            numeral: "6",
+            number: "6",
             english: "Six",
             khmer: "ប្រាំមួយ",
             pronunciation: "/sɪks/",
-            category: "Numbers"
+            category: "Numbers",
+            image: "../../images/numbers/6-pigs.png"
         },
         {
             id: "numbers-seven",
-            numeral: "7",
+            number: "7",
             english: "Seven",
             khmer: "ប្រាំពីរ",
             pronunciation: "/ˈsevən/",
-            category: "Numbers"
+            category: "Numbers",
+            image: "../../images/numbers/7-footballs.png"
         },
         {
             id: "numbers-eight",
-            numeral: "8",
+            number: "8",
             english: "Eight",
             khmer: "ប្រាំបី",
             pronunciation: "/eɪt/",
-            category: "Numbers"
+            category: "Numbers",
+            image: "../../images/numbers/8-motorbikes.png"
         },
         {
             id: "numbers-nine",
-            numeral: "9",
+            number: "9",
             english: "Nine",
             khmer: "ប្រាំបួន",
             pronunciation: "/naɪn/",
-            category: "Numbers"
+            category: "Numbers",
+            image: "../../images/numbers/9-pens.png"
         },
         {
             id: "numbers-ten",
-            numeral: "10",
+            number: "10",
             english: "Ten",
             khmer: "ដប់",
             pronunciation: "/ten/",
-            category: "Numbers"
+            category: "Numbers",
+            image: "../../images/numbers/10-books.png"
         },
-        {
+      /*  {
             id: "numbers-eleven",
             numeral: "11",
             english: "Eleven",
@@ -177,7 +197,7 @@ window.KmLessonData = {
             khmer: "ម្ភៃ",
             pronunciation: "/ˈtwenti/",
             category: "Numbers"
-        }
+        } */
     ]
 };
 

@@ -1,9 +1,27 @@
-window.KmLessons = window.KmLessons || {};
-
 window.KmLessonData = {
     id: "family",
-    quizCount: 10,
-    passingScore: 8,
+
+    quiz: {
+        questionCount: 10,
+        passingScore: 8,
+
+        activities: [
+            {
+                type: "multiple-choice",
+                weight: 1,
+                settings: {
+                    direction: "english-to-khmer"
+                }
+            },
+            {
+                type: "typing",
+                weight: 1,
+                settings: {
+                    direction: "random"
+                }
+}
+        ]
+    },
 
     vocabulary: [
 
